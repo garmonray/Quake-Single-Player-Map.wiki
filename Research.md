@@ -7,7 +7,5 @@ This connects to my map because
 This connects to my map because it uses multiple paths for players to choose from which make the flow very strategic. 
 
 In-game references
-
-![images](https:/
 ![Great-Bay-Temple-waterwheel](https://github.com/user-attachments/assets/38c4a6e1-052d-4766-b3aa-4d59a5780e4f)
 /github.com/user-attachments/assets/3b73d983-d88f-424a-82a7-a44b0bfc3c21)
