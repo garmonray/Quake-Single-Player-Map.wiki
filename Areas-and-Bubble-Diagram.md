@@ -7,6 +7,7 @@ Players should be on the lookout for different fruits and vegetable that look ou
 The area connects to other rooms by having items that look the same but would have different positions and it can fool players.
 ### Gameplay
 3 encounters with enemies; Puzzles that have players spot the difference between different food produce and various objects.
+
 # Museum
 ### Narrative
 The rooms that it contains would be the ancient exhibit, back rooms, Chinese exhibit, Japanese exhibit,
@@ -14,3 +15,14 @@ The architectural style would be more ancient to make the rooms resemble that th
 What happened recently was all of the artwork and sculptures have been missing from the museum.
 ### Gameplay
 The room is very large and lots of enemies happen. Multiple paths will lead to different exhibits that will have hints about the art.
+
+# Fire Church
+### Narrative
+What happened recently in the room was that it uses to be a church but then caught on fire and the player interacts with what remains of it.
+The architecture for this room is a mid-century modern.
+The location of this place is all by itself.
+### Gameplay
+The room is mostly platforming with lava pits and lots of ranged enemies.
+
+# Aquatic Forest
+### Narrative
