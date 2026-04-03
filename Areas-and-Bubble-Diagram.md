@@ -13,3 +13,4 @@ The rooms that it contains would be the ancient exhibit, back rooms, Chinese exh
 The architectural style would be more ancient to make the rooms resemble that they were found and had purpose.
 What happened recently was all of the artwork and sculptures have been missing from the museum.
 ### Gameplay
+The room is very large and lots of enemies happen. Multiple paths will lead to different exhibits that will have hints about the art.
