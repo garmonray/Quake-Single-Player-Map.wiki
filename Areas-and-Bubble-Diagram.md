@@ -37,3 +37,5 @@ A mixture of melee enemies and ranged enemies with a cycle of using different we
 This is an abandoned castle with nobody really controlling it. The king and queen passed away from a way not too long ago and no one was worthy enough to take the throne and rule the castle. The architecture will be medieval structure with a moat all around the castle to prevent enemies from crossing. 
 ### Gameplay
 This is where the player will begin the level, featuring a large area with minimum enemies. This represents the introduction to the level and for players to learn controls.
+
+<img width="1023" height="588" alt="Screenshot 2026-04-03 012230" src="https://github.com/user-attachments/assets/7d8ae2e5-30f9-4847-88dc-1c0a781910c1" />
