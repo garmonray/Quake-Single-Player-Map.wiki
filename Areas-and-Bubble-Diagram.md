@@ -26,3 +26,6 @@ The room is mostly platforming with lava pits and lots of ranged enemies.
 
 # Aquatic Forest
 ### Narrative
+What happened recently is that the forest was drowned and now engulf underwater.
+The player should be on the lookout for various hidden pathways that could lead them to secret areas or to puzzles.
+The rooms that it normally contains are a cave, Treehouses, 
