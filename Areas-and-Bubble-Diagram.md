@@ -28,4 +28,7 @@ The room is mostly platforming with lava pits and lots of ranged enemies.
 ### Narrative
 What happened recently is that the forest was drowned and now engulf underwater.
 The player should be on the lookout for various hidden pathways that could lead them to secret areas or to puzzles.
-The rooms that it normally contains are a cave, Treehouses, 
+The rooms that it normally contains are caves and Treehouses.
+
+### Gameplay
+A mixture of melee enemies and ranged enemies with a cycle of using different weapons for the respective enemy.
