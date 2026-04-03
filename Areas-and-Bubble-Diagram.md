@@ -29,10 +29,11 @@ The room is mostly platforming with lava pits and lots of ranged enemies.
 What happened recently is that the forest was drowned and now engulf underwater.
 The player should be on the lookout for various hidden pathways that could lead them to secret areas or to puzzles.
 The rooms that it normally contains are caves and Treehouses.
-
 ### Gameplay
 A mixture of melee enemies and ranged enemies with a cycle of using different weapons for the respective enemy.
 
 # Castle
 ### Narrative
 This is an abandoned castle with nobody really controlling it. The king and queen passed away from a way not too long ago and no one was worthy enough to take the throne and rule the castle. The architecture will be medieval structure with a moat all around the castle to prevent enemies from crossing. 
+### Gameplay
+This is where the player will begin the level, featuring a large area with minimum enemies. This represents the introduction to the level and for players to learn controls.
