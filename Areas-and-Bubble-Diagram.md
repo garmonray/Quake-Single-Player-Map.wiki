@@ -32,3 +32,7 @@ The rooms that it normally contains are caves and Treehouses.
 
 ### Gameplay
 A mixture of melee enemies and ranged enemies with a cycle of using different weapons for the respective enemy.
+
+# Castle
+### Narrative
+This is an abandoned castle with nobody really controlling it. The king and queen passed away from a way not too long ago and no one was worthy enough to take the throne and rule the castle. The architecture will be medieval structure with a moat all around the castle to prevent enemies from crossing. 
