@@ -15,5 +15,7 @@ This connects to the map because the overall structure of it provides a lot of v
 
 This connects to the map because it changes up gameplay with the platforming and the fire at the bottom.
 
+## Breakdown
+In the art museum paint over, the 2nd floor resembles various columns that help support the archway, from having 2 to support the wall structure and 4 along the center to help capture the architecture of a Greece style. Most of the paint over is symmetrical to each other, so majority of it is more duplicating half of the section on the other side.
 ## MoodBoard
 <img width="1211" height="726" alt="Screenshot 2026-04-04 021802" src="https://github.com/user-attachments/assets/6d62fcbd-9bfa-4544-b08c-6c3f40a64d25" />
