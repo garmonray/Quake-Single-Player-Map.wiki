@@ -32,7 +32,7 @@ What's about to happen is the player finds a gate the leads them in front of a p
 
 **How do people interact with this location before the player arrives?**
 
-Players will interact with locations by finding and examining buttons that are found within their respective elements: underwater, across lava.
+Players will interact with locations by finding and examining buttons that are found within their respective elements: underwater and across lava.
 
 **Where is this place in the world?**
 
