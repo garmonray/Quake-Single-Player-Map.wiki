@@ -3,6 +3,11 @@ My first step of preproduction for the map was to identify what theme I came up 
 Gameplay related themes
 I wanted the players to feel both clever and on edge
 
+## ## Image texture
+<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/ed5d9985-fcd2-4527-9011-4785618c5664" />
+<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/ed5d9985-fcd2-4527-9011-4785618c5664" />
+
+
 ## 5 questions
 **What should the player be on the lookout for?**
 
