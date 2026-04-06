@@ -1,9 +1,9 @@
 My first step of preproduction for the map was to identify what theme I came up with. I wanted the theme to be more elemental and futuristic, and players would have to be more strategic. Similar to Paper Mario: the origami king, where the puzzles are based on the respective element I wanted to have those types of puzzles. I also wanted to have some technical theme on top of it to bring out the futuristic environment. 
 
-## Gameplay related themes
+## Gameplay Related Themes
 I wanted the players to feel clever because most of my levels consist of some puzzles that players would have to solve that would reward them.
 
-## Image texture
+## Image Texture
 <img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/ed5d9985-fcd2-4527-9011-4785618c5664" />
 <img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/c366ea85-5c30-4f94-8ece-6d9d54772d53" />
 <img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/2aec8386-b7bc-436f-8fd2-6e5000a18b62" />
@@ -17,7 +17,7 @@ I wanted the players to feel clever because most of my levels consist of some pu
 
 I also tried to answer some questions to further deepen the theme with where the locations are, what happening in the world, and some architecture to get ideas.
 
-## 5 questions
+## 5 Them Questions
 **What should the player be on the lookout for?**
 
 The player should be on the lookout for is the different types of elements.
