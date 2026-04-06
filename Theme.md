@@ -1,4 +1,4 @@
-My first step of preproduction for the map was to identify what theme I came up with. I wanted the theme to be more elemental, and players would have to be more strategic. Similar to Paper Mario: the origami king, where the puzzles are based on the respective element I wanted to have those types of puzzles.
+My first step of preproduction for the map was to identify what theme I came up with. I wanted the theme to be more elemental and futuristic, and players would have to be more strategic. Similar to Paper Mario: the origami king, where the puzzles are based on the respective element I wanted to have those types of puzzles. I also wanted to have some technical theme on top of it to bring out the futuristic environment. 
 
 ## Gameplay related themes
 I wanted the players to feel clever because most of my levels consist of some puzzles that players would have to solve that would reward them.
