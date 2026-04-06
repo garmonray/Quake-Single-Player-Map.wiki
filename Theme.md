@@ -9,6 +9,8 @@ I wanted the players to feel both clever and on edge
 <img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/2aec8386-b7bc-436f-8fd2-6e5000a18b62" />
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/27096d82-6dc9-49c2-96c7-3c54077200f6" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/f2ef2daa-8fcf-4b78-a499-78cee1bfb942" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/edb9b479-c933-4cd6-b5c4-3c9763216d8c" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/efed75bf-7f5d-4b18-aba2-9613883f6032" />
 
 
 
