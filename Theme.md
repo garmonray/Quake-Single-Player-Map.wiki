@@ -8,5 +8,5 @@ I wanted the players to feel both clever and on edge
 The player should be on the lookout for is the different types of elements.
 
 **What is its architectural style?**
-The architectural style I want for the games would be a mix of futuristic/technical and jungle.
+The architectural style I want for the games would be a mix of futuristic/technical
 
