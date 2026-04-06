@@ -11,6 +11,9 @@ I wanted the players to feel both clever and on edge
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/f2ef2daa-8fcf-4b78-a499-78cee1bfb942" />
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/edb9b479-c933-4cd6-b5c4-3c9763216d8c" />
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/efed75bf-7f5d-4b18-aba2-9613883f6032" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/9a479099-df39-455d-91bf-3e6fdc1ac4f4" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/9bcd1dbb-775c-44d1-a5a0-05c863f1d6fe" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/d84169c1-2081-4f7c-93b5-4f81a392f455" />
 
 
 
