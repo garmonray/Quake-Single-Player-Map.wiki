@@ -15,9 +15,7 @@ I wanted the players to feel both clever and on edge
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/9bcd1dbb-775c-44d1-a5a0-05c863f1d6fe" />
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/d84169c1-2081-4f7c-93b5-4f81a392f455" />
 
-
-
-
+I also tried to answer some questions to further deepen the theme with where the locations are, what happening in the world, and some architecture to get ideas.
 
 ## 5 questions
 **What should the player be on the lookout for?**
