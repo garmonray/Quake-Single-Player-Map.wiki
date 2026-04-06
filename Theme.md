@@ -3,10 +3,18 @@ My first step of preproduction for the map was to identify what theme I came up 
 Gameplay related themes
 I wanted the players to feel both clever and on edge
 
-5 questions
+## 5 questions
 **What should the player be on the lookout for?**
 The player should be on the lookout for is the different types of elements.
 
 **What is its architectural style?**
 The architectural style I want for the games would be a mix of futuristic/technical
 
+**What is about to happen?**
+What's about to happen is the player finds a gate the leads them in front of a place that looks high tech.
+
+**How do people interact with this location before the player arrives?**
+Players will interact with locations by finding and examining buttons that are found within their respective elements: underwater, across lava.
+
+**Where is this place in the world? **
+The place is located inside a dataspace that is filled with technical accessories.
