@@ -18,5 +18,6 @@ The player hits a button that opens 2 doors.
 The player progress through the aisle and is greeted with the Ogre enemy and the grunt enemy with the chao encounter, with ammo and health to pick up.
 The player presses the button that opens the door and behind it triggers the ogre enemy with a button behind it that presents the key.
 The players get encountered by a grunt and an ogre in a corned encounter.
+The player encounters 2 buttons that the player has to pick which one opens the bookshelf or be in for a surprise.
 
 
