@@ -12,3 +12,7 @@
 9. (Optional), the player would be sent to the basement, and the enemy grunt would appear.
 # Fruit Produce
 ![Store](https://github.com/user-attachments/assets/15930130-ffa6-4fd7-afc8-0c402e42311b)
+### Walkthrough
+The player enters the Fruit and produces section from the left side of the castle.
+The player hits a button that 
+
