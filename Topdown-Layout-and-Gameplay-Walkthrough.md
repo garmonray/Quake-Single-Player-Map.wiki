@@ -19,5 +19,7 @@ The player progress through the aisle and is greeted with the Ogre enemy and the
 The player presses the button that opens the door and behind it triggers the ogre enemy with a button behind it that presents the key.
 The players get encountered by a grunt and an ogre in a corned encounter.
 The player encounters 2 buttons that the player has to pick which one opens the bookshelf or be in for a surprise.
+The player will notice some health, ammo, and armor towards the middle aisle.
+The player will now go back into the courtyard and progress to the big door.
 
 
