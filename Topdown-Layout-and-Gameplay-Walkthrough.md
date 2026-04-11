@@ -14,7 +14,7 @@
 ![Store](https://github.com/user-attachments/assets/15930130-ffa6-4fd7-afc8-0c402e42311b)
 ### Walkthrough
 1. The player enters the Fruit and produces section from the left side of the castle.
-2. The player hits a button that opens 2 doors.
+2. The player hits a button that opens 2 doors. (Optionally, if the players go into the left door, they will get dropped back into the basement room of the courtyard).
 3. The player progress through the aisle and is greeted with two grunt enemies with a health item behind one of the grunts.
 4. The player is encountered with their first ogre enemy and grenade laugher in a chaos encounter that they will have to defeat to move on.
 5. The players hit a button that opens a door, but something feels odd about this door.
