@@ -11,7 +11,7 @@
 8. The player runs to the door that had the bookshelf blocked and uses the key to progress to the next area.
 9. (Optional), the player would be sent to the basement, and the enemy grunt would appear.
 # Fruit Produce
-![Store](https://github.com/user-attachments/assets/15930130-ffa6-4fd7-afc8-0c402e42311b)
+![Store](https://github.com/user-attachments/assets/c153597c-31aa-42a7-b3a6-10dd4c4daebd)
 ### Walkthrough
 1. The player enters the Fruit and produces section from the left side of the castle.
 2. The player hits a button that opens 2 doors. (Optionally, if the players go into the left door, they will get dropped back into the basement room of the courtyard).
