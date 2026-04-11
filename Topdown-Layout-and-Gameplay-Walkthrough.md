@@ -13,13 +13,18 @@
 # Fruit Produce
 ![Store](https://github.com/user-attachments/assets/15930130-ffa6-4fd7-afc8-0c402e42311b)
 ### Walkthrough
-The player enters the Fruit and produces section from the left side of the castle.
-The player hits a button that opens 2 doors.
-The player progress through the aisle and is greeted with the Ogre enemy and the grunt enemy with the chao encounter, with ammo and health to pick up.
-The player presses the button that opens the door and behind it triggers the ogre enemy with a button behind it that presents the key.
-The players get encountered by a grunt and an ogre in a corned encounter.
-The player encounters 2 buttons that the player has to pick which one opens the bookshelf or be in for a surprise.
-The player will notice some health, ammo, and armor towards the middle aisle.
-The player will now go back into the courtyard and progress to the big door.
+1. The player enters the Fruit and produces section from the left side of the castle.
+2. The player hits a button that opens 2 doors.
+3. The player progress through the aisle and is greeted with two grunt enemies with a health item behind one of the grunts.
+4. The player is encountered with their first ogre enemy and grenade laugher in a chaos encounter that they will have to defeat to move on.
+5. The players hit a button that opens a door, but something feels odd about this door.
+6. The player walks in the door to be greeted with an ogre with a button behind them.
+7. The player kills the ogre and presses the button revealing a key.
+8. When the player gets out the door, they'll find themselves surrounded by grunts and ogres.
+9. (Optionally) The player will find a secret area that requires them to step on the button and also shoot the button that's by the shelf.
+10. The player proceeds down the back aisle to find a closed door with two buttons.
+11. When the players shoot this button, it opens the door.
+12. When the players shoot this button, it drops them in the moat back to the courtyard. 
+13. The player go back into the courtyard and go to the big door.
 
 
