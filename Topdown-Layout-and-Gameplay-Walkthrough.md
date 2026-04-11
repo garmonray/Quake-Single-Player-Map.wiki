@@ -14,5 +14,9 @@
 ![Store](https://github.com/user-attachments/assets/15930130-ffa6-4fd7-afc8-0c402e42311b)
 ### Walkthrough
 The player enters the Fruit and produces section from the left side of the castle.
-The player hits a button that 
+The player hits a button that opens 2 doors.
+The player progress through the aisle and is greeted with the Ogre enemy and the grunt enemy with the chao encounter, with ammo and health to pick up.
+The player presses the button that opens the door and behind it triggers the ogre enemy with a button behind it that presents the key.
+The players get encountered by a grunt and an ogre in a corned encounter.
+
 
