@@ -1,0 +1,13 @@
+The iterations that I did was mainly make navigating the level much easier and fixing the buttons. I added textures that tell players whether to push or shoot the buttons and any key doors have a silver or gold key on it. For the museum, I had the 4 rooms be more sequential where player would start at 1 guess the correct painting gets the key, use that key to go into room 2, etc. I'm mainly proud of those specifically because when it was play tested it was going out of hand, the buttons were working, and the navigating was too confusing, and I already knew this was going to need a massive revision. Now it plays as intended. I add some hidden areas that I didn't get to add in the block out stage and I'm really happy with them. Overall, I'm really happy with this version compared to the first pass because I solved all the problems that made the first pass bad and it feels that I also got rewarded for some puzzle, which in this case, a playable level.
+
+<img width="1385" height="343" alt="Screenshot 2026-04-26 201704" src="https://github.com/user-attachments/assets/c1b0dd21-ed4f-442a-a7f6-00ef27df913b" />
+
+
+
+<img width="1271" height="454" alt="Screenshot 2026-04-26 201758" src="https://github.com/user-attachments/assets/e283376b-bf97-4b89-9e2b-073fd67c0807" />
+
+
+
+
+
+https://youtu.be/ReF7Bov-dn4
