@@ -1,0 +1,1 @@
+For lighting and textures, I decided to do textures first after the greybox because I wanted to make the theme much clearer and I had an idea of what textures to use for each room. I let lighting be last because I wanted that to be setting the mood with the textures, or to see how the room looks with the textures on first and have the lighting capture the mood.
