@@ -8,8 +8,10 @@ In this screenshot I added textures that tell players they needed a key to progr
 In this screenshot, the rooms are in sequential order so that players won't get confused, about which room to go in next. There is a third door it just behind the camera.
 
 ## Before
-<img width="1364" height="604" alt="Screenshot 2026-05-04 144812" src="https://github.com/user-attachments/assets/e0509805-7aec-4b01-a2b6-19dc93021d50" />
+<img width="1364" height="604" alt="Screenshot 2026-05-04 144812" src="https://github.com/user-attachments/assets/f4d9b8d2-7f56-497b-996d-6a7547a503fc" />
 
+## After
+<img width="1254" height="587" alt="Screenshot 2026-05-04 145255" src="https://github.com/user-attachments/assets/b0595966-d602-42c5-b79d-1d75f3897152" />
 
 
 https://youtu.be/ReF7Bov-dn4
