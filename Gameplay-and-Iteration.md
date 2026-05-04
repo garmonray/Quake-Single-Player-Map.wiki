@@ -9,9 +9,9 @@ In this screenshot, the rooms are in sequential order so that players won't get 
 
 ## Before
 <img width="1364" height="604" alt="Screenshot 2026-05-04 144812" src="https://github.com/user-attachments/assets/f4d9b8d2-7f56-497b-996d-6a7547a503fc" />
-
+In this screenshot, I had the shambler in the room with the fish enemies and I wanted to create some difficulty along with the water.
 ## After
 <img width="1254" height="587" alt="Screenshot 2026-05-04 145255" src="https://github.com/user-attachments/assets/b0595966-d602-42c5-b79d-1d75f3897152" />
-
+In this screenshot, I took out the shambler because it was to difficulty for players when going against the shambler and also the underwater gimmick.
 
 https://youtu.be/ReF7Bov-dn4
